@@ -1,0 +1,54 @@
+{
+  "name": "@cutitdown/web",
+  "version": "0.0.0-development",
+  "private": true,
+  "bugs": {
+    "url": "https://github.com/lmaosyed/cut-it-down/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lmaosyed/cut-it-down.git"
+  },
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Jonah Snider",
+    "email": "jonah@jonah.pw",
+    "url": "https://jonahsnider.com"
+  },
+  "scripts": {
+    "build": "NODE_ENV=production next build --webpack",
+    "dev": "next dev --webpack",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@heroicons/react": "^2.2.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@tanstack/react-query": "^5.108.7",
+    "@trpc/client": "^11.36.13",
+    "@trpc/next": "^11.36.13",
+    "@trpc/react-query": "^11.36.13",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@cutitdown/api": "workspace:*",
+    "apexcharts": "^5.16.0",
+    "clsx": "^2.1.1",
+    "dotenv": "^17.4.2",
+    "framer-motion": "^12.43.0",
+    "millify": "^6.1.0",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-apexcharts": "^1.9.0",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@trpc/server": "^11.36.13",
+    "@vercel/edge": "^1.3.3"
+  },
+  "packageManager": "bun@1.3.10",
+  "engines": {
+    "node": "24.x"
+  }
+}

@@ -1,0 +1,55 @@
+{
+	"version": "5",
+	"dialect": "pg",
+	"entries": [
+		{
+			"idx": 0,
+			"version": "5",
+			"when": 1711606474248,
+			"tag": "0000_sweet_marvel_apes",
+			"breakpoints": true
+		},
+		{
+			"idx": 1,
+			"version": "7",
+			"when": 1717471829465,
+			"tag": "0001_minor_dormammu",
+			"breakpoints": true
+		},
+		{
+			"idx": 2,
+			"version": "7",
+			"when": 1717476347102,
+			"tag": "0002_complex_pretty_boy",
+			"breakpoints": true
+		},
+		{
+			"idx": 3,
+			"version": "7",
+			"when": 1772472000000,
+			"tag": "0003_premium_feature_pack",
+			"breakpoints": true
+		},
+		{
+			"idx": 4,
+			"version": "7",
+			"when": 1772472600000,
+			"tag": "0004_api_keys_and_principals",
+			"breakpoints": true
+		},
+		{
+			"idx": 5,
+			"version": "7",
+			"when": 1772473200000,
+			"tag": "0005_users_and_sessions",
+			"breakpoints": true
+		},
+		{
+			"idx": 6,
+			"version": "7",
+			"when": 1772473800000,
+			"tag": "0006_schema_guard",
+			"breakpoints": true
+		}
+	]
+}

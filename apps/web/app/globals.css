@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+	--color-cutitdown-bg: #050a14;
+	--color-cutitdown-panel: #0b1222;
+	--color-cutitdown-panel-soft: #0f172a;
+	--color-cutitdown-border: #1e2a44;
+	--color-cutitdown-text: #dbe8ff;
+	--color-cutitdown-muted: #8091b0;
+	--color-cutitdown-cyan: #35d4e8;
+	--color-cutitdown-cyan-strong: #18e3ff;
+	--color-cutitdown-cyan-soft: #123846;
+}
+
+body {
+	color: var(--color-cutitdown-text);
+	background-color: var(--color-cutitdown-bg);
+	background-image:
+		radial-gradient(circle at 50% 20%, rgba(53, 212, 232, 0.16), transparent 38%),
+		linear-gradient(rgba(53, 212, 232, 0.08) 1px, transparent 1px),
+		linear-gradient(90deg, rgba(53, 212, 232, 0.08) 1px, transparent 1px);
+	background-size:
+		100% 100%,
+		44px 44px,
+		44px 44px;
+	background-position:
+		center center,
+		center center,
+		center center;
+}
+
+a {
+	color: var(--color-cutitdown-cyan);
+}
+
+.surface {
+	background: linear-gradient(180deg, rgba(11, 18, 34, 0.92), rgba(11, 18, 34, 0.82));
+	border: 1px solid var(--color-cutitdown-border);
+	backdrop-filter: blur(6px);
+}
+
+.pill-button {
+	background: linear-gradient(90deg, var(--color-cutitdown-cyan), var(--color-cutitdown-cyan-strong));
+	color: #031019;
+	font-weight: 700;
+	border-radius: 0.9rem;
+	box-shadow: 0 0 24px rgba(53, 212, 232, 0.28);
+}
+
+.pill-button:disabled {
+	opacity: 0.55;
+	box-shadow: none;
+}
+
+.text-muted {
+	color: var(--color-cutitdown-muted);
+}
+
+.text-glow {
+	color: var(--color-cutitdown-cyan);
+	text-shadow: 0 0 20px rgba(53, 212, 232, 0.45);
+}

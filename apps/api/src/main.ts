@@ -1,0 +1,43 @@
+import { NestFactory } from '@nestjs/core';
+import { DocumentBuilder, SwaggerModule } from '@nestjs/swagger';
+import { cleanupOpenApiDoc } from 'nestjs-zod';
+import { AppModule } from './app.module.js';
+import { ConfigService } from './config/config.service.js';
+import { OpenapiTag } from './openapi/openapi-tag.enum.js';
+import { TrpcService } from './trpc/trpc.service.js';
+
+const app = await NestFactory.create(AppModule, {
+	abortOnError: process.env['NODE_ENV'] !== 'development',
+	cors: true,
+});
+
+const trpcService = app.get(TrpcService);
+
+trpcService.register(app);
+
+const openApiConfig = new DocumentBuilder()
+	.setTitle('CutItDown API')
+	.setOpenAPIVersion('3.1.1')
+	.setDescription('A URL shortener that uses zero width characters.')
+	.setVersion('2.0.0')
+	.setContact('CutItDown', 'https://localhost:3000', 'admin@localhost')
+	.setLicense('Apache 2.0', 'https://www.apache.org/licenses/LICENSE-2.0.html');
+
+for (const tag of Object.values(OpenapiTag)) {
+	openApiConfig.addTag(tag);
+}
+const openApiDoc = SwaggerModule.createDocument(
+	app,
+
+	openApiConfig.build(),
+);
+
+SwaggerModule.setup('api', app, cleanupOpenApiDoc(openApiDoc), {
+	jsonDocumentUrl: '/openapi.json',
+	yamlDocumentUrl: '/openapi.yaml',
+	ui: false,
+});
+
+const configService = app.get(ConfigService);
+
+await app.listen(configService.port);
